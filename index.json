@@ -1,0 +1,464 @@
+{
+  "fiches": [
+    {
+      "identifiant": "adobe-after-effects",
+      "nom": "Adobe After Effects",
+      "type": "logiciel",
+      "lien": "https://www.adobe.com/fr/products/aftereffects.html",
+      "logo": {
+        "chemin": "logos/adobe-after-effects.svg",
+        "source": "https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/after-effects-40.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il intervient en production, après la conception, pour l’animation graphique et les effets visuels d’une campagne.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "adobe-photoshop",
+      "nom": "Adobe Photoshop",
+      "type": "logiciel",
+      "lien": "https://www.adobe.com/fr/products/photoshop.html",
+      "logo": {
+        "chemin": "logos/adobe-photoshop.svg",
+        "source": "https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/photoshop-40.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il retouche une image existante, donc il vient après la prise de vue ou la génération d’image.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "ai-firstify",
+      "nom": "AI-Firstify",
+      "type": "plugin",
+      "lien": "https://github.com/techwolf-ai/ai-first-toolkit",
+      "logo": {
+        "chemin": "logos/ai-firstify.png",
+        "source": "https://github.com/techwolf-ai.png?size=460",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "aiguiller",
+        "justification": "Il audite d’abord le projet puis oriente vers l’un de ses trois modes : audit, restructuration ou démarrage.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "canva-mcp",
+      "nom": "Canva MCP",
+      "type": "connecteur",
+      "lien": "https://www.canva.com/canva-mcp/",
+      "logo": {
+        "chemin": "logos/canva-mcp.svg",
+        "source": "https://www.canva.dev/assets/connect/Canva-logos.zip (fichier « Canva logos/svg/Canva Icon logo.svg »)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "en parallèle",
+        "justification": "Il redimensionne et décline un même design dans plusieurs formats à la fois.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "code-review",
+      "nom": "Code Review",
+      "type": "plugin",
+      "lien": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-review",
+      "logo": {
+        "chemin": "logos/code-review.png",
+        "source": "https://github.com/anthropics.png?size=460",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "en parallèle",
+        "justification": "Il relit une pull request avec plusieurs agents lancés en parallèle.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "context7",
+      "nom": "Context7",
+      "type": "connecteur",
+      "lien": "https://context7.com",
+      "logo": {
+        "chemin": "logos/context7.svg",
+        "source": "https://context7.com/brand/context7-icon-green.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il fournit la documentation à jour de la bonne version avant que l’agent écrive le code.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "descript",
+      "nom": "Descript",
+      "type": "logiciel",
+      "lien": "https://www.descript.com",
+      "logo": {
+        "chemin": "logos/descript.svg",
+        "source": "https://static-cdn.descript.com/web/icons/favicon.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Le montage se fait à partir du texte de la transcription, donc après celle-ci.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "exa-mcp",
+      "nom": "Exa MCP",
+      "type": "connecteur",
+      "lien": "https://exa.ai/docs/get-started/exa-mcp",
+      "logo": {
+        "chemin": "logos/exa-mcp.svg",
+        "source": "https://exa.imgix.net/site/brand/exa-logos.zip (fichier « exa-logo/icons/svg/icon-square.svg »)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "Son agent de recherche mène une recherche en plusieurs étapes, recherche web puis lecture de pages.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "figma-mcp-server",
+      "nom": "Figma MCP server",
+      "type": "connecteur",
+      "lien": "https://developers.figma.com/docs/figma-mcp-server/",
+      "logo": {
+        "chemin": "logos/figma-mcp-server.svg",
+        "source": "https://cdn.sanity.io/files/599r6htc/regionalized/9200bce6d92988205ab756696d291c8adcf1ff5b.zip (fichier « Figma Brand Assets/Figma Icon (Full-color)/Figma Icon (Full-color).svg »)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il passe le contexte des fichiers Figma à l’agent pour coder, de la maquette vers le code.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "frontend-design",
+      "nom": "frontend-design",
+      "type": "skill",
+      "lien": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "logo": {
+        "chemin": "logos/frontend-design.png",
+        "source": "https://github.com/anthropics.png?size=460",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "aiguiller",
+        "justification": "Elle oriente Claude vers une direction visuelle affirmée plutôt que vers une interface générique.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "github-mcp-server",
+      "nom": "GitHub MCP Server",
+      "type": "connecteur",
+      "lien": "https://github.com/github/github-mcp-server",
+      "logo": {
+        "chemin": "logos/github-mcp-server.svg",
+        "source": "https://brand.github.com/GitHub_Logos.zip (fichier « GitHub Logos/SVG/GitHub_Invertocat_Black_Clearspace.svg »)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "Il réunit dans l’agent la lecture du code, les issues, les pull requests et le suivi des workflows.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "grill-me",
+      "nom": "grill-me",
+      "type": "skill",
+      "lien": "https://github.com/mattpocock/skills/blob/main/docs/productivity/grill-me.md",
+      "logo": {
+        "chemin": "logos/grill-me.png",
+        "source": "https://github.com/mattpocock.png?size=460",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "confronter",
+        "justification": "Elle soumet une idée ou un plan à un interrogatoire serré avant de s’engager.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "hyperframes",
+      "nom": "HyperFrames",
+      "type": "logiciel",
+      "lien": "https://hyperframes.heygen.com/",
+      "logo": {
+        "chemin": "logos/hyperframes.svg",
+        "source": "https://hyperframes.heygen.com/favicon.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il transforme en vidéo MP4 du HTML, du CSS et du JavaScript écrits en amont par des agents.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "mobbin-mcp",
+      "nom": "Mobbin MCP",
+      "type": "connecteur",
+      "lien": "https://mobbin.com/mcp",
+      "logo": {
+        "chemin": "logos/mobbin-mcp.svg",
+        "source": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "confronter",
+        "justification": "Il met en regard du projet des écrans et parcours d’applications réelles servant de références.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "notion-mcp",
+      "nom": "Notion MCP",
+      "type": "connecteur",
+      "lien": "https://developers.notion.com/guides/mcp/overview",
+      "logo": {
+        "chemin": "logos/notion-mcp.png",
+        "source": "https://www.notion.com/front-static/logo-ios.png",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "Il centralise dans l’espace Notion la recherche, la création et la mise à jour des pages et bases de l’équipe.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "playwright-mcp",
+      "nom": "Playwright MCP",
+      "type": "connecteur",
+      "lien": "https://github.com/microsoft/playwright-mcp",
+      "logo": {
+        "chemin": "logos/playwright-mcp.svg",
+        "source": "https://playwright.dev/img/playwright-logo.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "confronter",
+        "justification": "Il pilote un vrai navigateur pour confronter la page construite à ce qui était attendu.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "remotion",
+      "nom": "Remotion",
+      "type": "logiciel",
+      "lien": "https://www.remotion.dev",
+      "logo": {
+        "chemin": "logos/remotion.svg",
+        "source": "https://raw.githubusercontent.com/remotion-dev/brand/main/logo.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il produit des vidéos à partir de code React, à la main, par automatisation ou avec un agent.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "skill-creator",
+      "nom": "skill-creator",
+      "type": "skill",
+      "lien": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "logo": {
+        "chemin": "logos/skill-creator.png",
+        "source": "https://github.com/anthropics.png?size=460",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "confronter",
+        "justification": "Il évalue une skill par des tests et des comparaisons chiffrées.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "skills-d-emil-kowalski",
+      "nom": "Skills d’Emil Kowalski",
+      "type": "skill",
+      "lien": "https://github.com/emilkowalski/skills",
+      "logo": {
+        "chemin": "logos/skills-d-emil-kowalski.jpg",
+        "source": "https://github.com/emilkowalski.png?size=460",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Ces skills portent sur l’animation et la finition d’une interface déjà construite.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "supabase-mcp",
+      "nom": "Supabase MCP",
+      "type": "connecteur",
+      "lien": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "logo": {
+        "chemin": "logos/supabase-mcp.svg",
+        "source": "https://supabase.com/brand-assets/supabase-icon-green-transparent.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il applique tables, SQL et migrations d’un projet Supabase au fil du développement.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "superpowers",
+      "nom": "Superpowers",
+      "type": "plugin",
+      "lien": "https://github.com/obra/superpowers",
+      "logo": {
+        "chemin": "logos/superpowers.jpg",
+        "source": "https://github.com/obra.png?size=460",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "Il conduit tout le développement, du cadrage au plan, aux tests d’abord, aux sous-agents et à la relecture.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "vercel-mcp",
+      "nom": "Vercel MCP",
+      "type": "connecteur",
+      "lien": "https://vercel.com/docs/agent-resources/vercel-mcp",
+      "logo": {
+        "chemin": "logos/vercel-mcp.svg",
+        "source": "https://vercel.com/geist/brands/assets/vercel-symbol-black.svg",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-06",
+      "geste_probable": {
+        "valeur": "enchaîner",
+        "justification": "Il donne accès aux déploiements et aux journaux, l’étape qui suit la construction du site.",
+        "hypothese": true
+      }
+    }
+  ],
+  "modeles": [
+    {
+      "identifiant": "claude-opus-5-5",
+      "nom": "Claude Opus 5.5",
+      "lien": "https://www.anthropic.com/claude-opus-5-5"
+    },
+    {
+      "identifiant": "claude-opus-5",
+      "nom": "Claude Opus 5",
+      "lien": "https://www.anthropic.com/news/claude-opus-5"
+    },
+    {
+      "identifiant": "flux-3-1-image",
+      "nom": "FLUX 3.1 Image",
+      "lien": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "identifiant": "kling-4-0",
+      "nom": "Kling 4.0",
+      "lien": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising/"
+    },
+    {
+      "identifiant": "minimax-h3",
+      "nom": "MiniMax H3",
+      "lien": "https://www.minimax.io/blog/minimax-h3"
+    },
+    {
+      "identifiant": "nano-banana-pro",
+      "nom": "Nano Banana Pro",
+      "lien": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+    },
+    {
+      "identifiant": "nano-banana",
+      "nom": "Nano Banana",
+      "lien": "https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/"
+    },
+    {
+      "identifiant": "seedream-5-5",
+      "nom": "Seedream 5.5",
+      "lien": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+    }
+  ]
+}
