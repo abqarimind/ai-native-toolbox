@@ -1,0 +1,182 @@
+{
+  "adobe-after-effects": {
+    "chemin": "logos/adobe-after-effects.svg",
+    "source": "https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/after-effects-40.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "adobe-photoshop": {
+    "chemin": "logos/adobe-photoshop.svg",
+    "source": "https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/photoshop-40.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "ai-firstify": {
+    "chemin": "logos/ai-firstify.png",
+    "source": "https://github.com/techwolf-ai.png?size=460",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "canva-mcp": {
+    "chemin": "logos/canva-mcp.svg",
+    "source": "https://www.canva.dev/assets/connect/Canva-logos.zip (fichier « Canva logos/svg/Canva Icon logo.svg »)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "code-review": {
+    "chemin": "logos/code-review.png",
+    "source": "https://github.com/anthropics.png?size=460",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "context7": {
+    "chemin": "logos/context7.svg",
+    "source": "https://context7.com/brand/context7-icon-green.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "descript": {
+    "chemin": "logos/descript.svg",
+    "source": "https://static-cdn.descript.com/web/icons/favicon.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "exa-mcp": {
+    "chemin": "logos/exa-mcp.svg",
+    "source": "https://exa.imgix.net/site/brand/exa-logos.zip (fichier « exa-logo/icons/svg/icon-square.svg »)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "figma-mcp-server": {
+    "chemin": "logos/figma-mcp-server.png",
+    "source": "https://static.figma.com/app/icon/2/icon-256.png",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "frontend-design": {
+    "chemin": "logos/frontend-design.png",
+    "source": "https://github.com/anthropics.png?size=460",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "github-mcp-server": {
+    "chemin": "logos/github-mcp-server.svg",
+    "source": "https://brand.github.com/GitHub_Logos.zip (fichier « GitHub Logos/SVG/GitHub_Invertocat_Black_Clearspace.svg »)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "grill-me": {
+    "chemin": "logos/grill-me.png",
+    "source": "https://github.com/mattpocock.png?size=460",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "hyperframes": {
+    "chemin": "logos/hyperframes.svg",
+    "source": "https://hyperframes.heygen.com/favicon.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "mobbin-mcp": {
+    "chemin": "logos/mobbin-mcp.svg",
+    "source": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "notion-mcp": {
+    "chemin": "logos/notion-mcp.png",
+    "source": "https://www.notion.com/front-static/logo-ios.png",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "playwright-mcp": {
+    "chemin": "logos/playwright-mcp.svg",
+    "source": "https://playwright.dev/img/playwright-logo.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "remotion": {
+    "chemin": "logos/remotion.svg",
+    "source": "https://raw.githubusercontent.com/remotion-dev/brand/main/logo.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "skill-creator": {
+    "chemin": "logos/skill-creator.png",
+    "source": "https://github.com/anthropics.png?size=460",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "skills-d-emil-kowalski": {
+    "chemin": "logos/skills-d-emil-kowalski.jpg",
+    "source": "https://github.com/emilkowalski.png?size=460",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "supabase-mcp": {
+    "chemin": "logos/supabase-mcp.svg",
+    "source": "https://supabase.com/brand-assets/supabase-icon-green-transparent.svg",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "superpowers": {
+    "chemin": "logos/superpowers.jpg",
+    "source": "https://github.com/obra.png?size=460",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "vercel-mcp": {
+    "chemin": "logos/vercel-mcp.png",
+    "source": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-256x256.png",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "weavon": {
+    "chemin": "logos/weavon.png",
+    "source": "https://weavon.org/assets/favicon.svg (SVG 32×32, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "hermit-crm": {
+    "chemin": "logos/hermit-crm.png",
+    "source": "https://hermitcrm.io/img/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "facturnorm": {
+    "chemin": "logos/facturnorm.png",
+    "source": "https://facturnorm.com/icon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "relaticle": {
+    "chemin": "logos/relaticle.png",
+    "source": "https://relaticle.com/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "skillspector": {
+    "chemin": "logos/skillspector.png",
+    "source": "https://github.com/NVIDIA.png (PNG 460×460 ; avatar de l’organisation NVIDIA, pas un logo du produit)",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "context-mode": {
+    "chemin": "logos/context-mode.png",
+    "source": "https://contextmode.ai/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "granite-docling-v2": {
+    "chemin": "logos/granite-docling-v2.png",
+    "source": "https://github.com/ibm-granite.png (PNG 460×460 ; avatar de l’organisation ibm-granite, pas un logo du modèle)",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "cohere-transcribe-2": {
+    "chemin": "logos/cohere-transcribe-2.png",
+    "source": "https://github.com/cohere-ai.png (PNG 460×460 ; avatar de l’organisation cohere-ai, pas un logo du modèle)",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  }
+}
