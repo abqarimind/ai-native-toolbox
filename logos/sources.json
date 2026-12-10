@@ -48,8 +48,8 @@
     "nature": "marque"
   },
   "figma-mcp-server": {
-    "chemin": "logos/figma-mcp-server.svg",
-    "source": "https://cdn.sanity.io/files/599r6htc/regionalized/9200bce6d92988205ab756696d291c8adcf1ff5b.zip (fichier « Figma Brand Assets/Figma Icon (Full-color)/Figma Icon (Full-color).svg »)",
+    "chemin": "logos/figma-mcp-server.png",
+    "source": "https://static.figma.com/app/icon/2/icon-256.png",
     "date": "2026-12-10",
     "nature": "marque"
   },
@@ -126,8 +126,8 @@
     "nature": "avatar GitHub"
   },
   "vercel-mcp": {
-    "chemin": "logos/vercel-mcp.svg",
-    "source": "https://vercel.com/geist/brands/assets/vercel-symbol-black.svg",
+    "chemin": "logos/vercel-mcp.png",
+    "source": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-256x256.png",
     "date": "2026-12-10",
     "nature": "marque"
   }
