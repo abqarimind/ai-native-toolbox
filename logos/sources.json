@@ -130,5 +130,53 @@
     "source": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-256x256.png",
     "date": "2026-12-10",
     "nature": "marque"
+  },
+  "weavon": {
+    "chemin": "logos/weavon.png",
+    "source": "https://weavon.org/assets/favicon.svg (SVG 32×32, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "hermit-crm": {
+    "chemin": "logos/hermit-crm.png",
+    "source": "https://hermitcrm.io/img/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "facturnorm": {
+    "chemin": "logos/facturnorm.png",
+    "source": "https://facturnorm.com/icon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "relaticle": {
+    "chemin": "logos/relaticle.png",
+    "source": "https://relaticle.com/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "skillspector": {
+    "chemin": "logos/skillspector.png",
+    "source": "https://github.com/NVIDIA.png (PNG 460×460 ; avatar de l’organisation NVIDIA, pas un logo du produit)",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "context-mode": {
+    "chemin": "logos/context-mode.png",
+    "source": "https://contextmode.ai/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+    "date": "2026-12-10",
+    "nature": "marque"
+  },
+  "granite-docling-v2": {
+    "chemin": "logos/granite-docling-v2.png",
+    "source": "https://github.com/ibm-granite.png (PNG 460×460 ; avatar de l’organisation ibm-granite, pas un logo du modèle)",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
+  },
+  "cohere-transcribe-2": {
+    "chemin": "logos/cohere-transcribe-2.png",
+    "source": "https://github.com/cohere-ai.png (PNG 460×460 ; avatar de l’organisation cohere-ai, pas un logo du modèle)",
+    "date": "2026-12-10",
+    "nature": "avatar GitHub"
   }
 }

@@ -96,6 +96,25 @@
       }
     },
     {
+      "identifiant": "context-mode",
+      "nom": "context-mode",
+      "type": "plugin",
+      "lien": "https://github.com/mksglu/context-mode",
+      "logo": {
+        "chemin": "logos/context-mode.png",
+        "source": "https://contextmode.ai/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-10",
+      "geste_probable": {
+        "valeur": "aiguiller",
+        "justification": "Il dirige la sortie volumineuse des outils vers un bac à sable et ne renvoie à l’agent que ce qui est imprimé ou retrouvé par recherche.",
+        "hypothese": true
+      }
+    },
+    {
       "identifiant": "context7",
       "nom": "Context7",
       "type": "connecteur",
@@ -149,6 +168,25 @@
       "geste_probable": {
         "valeur": "orchestrer",
         "justification": "Son agent de recherche mène une recherche en plusieurs étapes, recherche web puis lecture de pages.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "facturnorm",
+      "nom": "FacturNorm",
+      "type": "connecteur",
+      "lien": "https://facturnorm.com/",
+      "logo": {
+        "chemin": "logos/facturnorm.png",
+        "source": "https://facturnorm.com/icon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-10",
+      "geste_probable": {
+        "valeur": "confronter",
+        "justification": "Il confronte une facture électronique aux règles de la norme EN 16931 avant son envoi.",
         "hypothese": true
       }
     },
@@ -229,6 +267,25 @@
       }
     },
     {
+      "identifiant": "hermit-crm",
+      "nom": "Hermit CRM",
+      "type": "logiciel",
+      "lien": "https://hermitcrm.io/",
+      "logo": {
+        "chemin": "logos/hermit-crm.png",
+        "source": "https://hermitcrm.io/img/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-10",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "Il rassemble sociétés, contacts et échanges dans des fichiers que l’agent lit et met à jour.",
+        "hypothese": true
+      }
+    },
+    {
       "identifiant": "hyperframes",
       "nom": "HyperFrames",
       "type": "logiciel",
@@ -305,6 +362,25 @@
       }
     },
     {
+      "identifiant": "relaticle",
+      "nom": "Relaticle",
+      "type": "logiciel",
+      "lien": "https://github.com/relaticle/relaticle",
+      "logo": {
+        "chemin": "logos/relaticle.png",
+        "source": "https://relaticle.com/favicon.svg (SVG, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-10",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "Il centralise clients, opportunités et tâches dans un CRM où l’agent lit et écrit via son serveur MCP.",
+        "hypothese": true
+      }
+    },
+    {
       "identifiant": "remotion",
       "nom": "Remotion",
       "type": "logiciel",
@@ -358,6 +434,25 @@
       "geste_probable": {
         "valeur": "enchaîner",
         "justification": "Ces skills portent sur l’animation et la finition d’une interface déjà construite.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "skillspector",
+      "nom": "SkillSpector",
+      "type": "logiciel",
+      "lien": "https://github.com/NVIDIA/SkillSpector",
+      "logo": {
+        "chemin": "logos/skillspector.png",
+        "source": "https://github.com/NVIDIA.png (PNG 460×460 ; avatar de l’organisation NVIDIA, pas un logo du produit)",
+        "nature": "avatar GitHub",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-10",
+      "geste_probable": {
+        "valeur": "aiguiller",
+        "justification": "Son score et sa recommandation (SAFE ou DO_NOT_INSTALL) orientent la décision d’installer ou non une skill.",
         "hypothese": true
       }
     },
@@ -417,6 +512,25 @@
         "justification": "Il donne accès aux déploiements et aux journaux, l’étape qui suit la construction du site.",
         "hypothese": true
       }
+    },
+    {
+      "identifiant": "weavon",
+      "nom": "Weavon",
+      "type": "logiciel",
+      "lien": "https://weavon.org/",
+      "logo": {
+        "chemin": "logos/weavon.png",
+        "source": "https://weavon.org/assets/favicon.svg (SVG 32×32, rendu en PNG 512×512 par la veille ; fichier non tel que téléchargé)",
+        "nature": "marque",
+        "date": "2026-12-10"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-10",
+      "geste_probable": {
+        "valeur": "en parallèle",
+        "justification": "Le publipostage produit d’un coup un document personnalisé par client depuis un seul modèle.",
+        "hypothese": true
+      }
     }
   ],
   "modeles": [
@@ -431,9 +545,19 @@
       "lien": "https://www.anthropic.com/news/claude-opus-5"
     },
     {
+      "identifiant": "cohere-transcribe-2",
+      "nom": "Cohere Transcribe 2",
+      "lien": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
       "identifiant": "flux-3-1-image",
       "nom": "FLUX 3.1 Image",
       "lien": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "identifiant": "granite-docling-v2",
+      "nom": "Granite Docling v2",
+      "lien": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
       "identifiant": "kling-4-0",
