@@ -181,8 +181,8 @@
   },
   "gpt-6-3-astra": {
     "chemin": "logos/gpt-6-3-astra.png",
-    "source": "https://github.com/openai.png",
-    "date": "2026-12-12",
+    "source": "https://github.com/openai.png?size=460",
+    "date": "2026-12-13",
     "nature": "avatar GitHub"
   }
 }
