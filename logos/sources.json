@@ -178,5 +178,11 @@
     "source": "https://github.com/cohere-ai.png (PNG 460×460 ; avatar de l’organisation cohere-ai, pas un logo du modèle)",
     "date": "2026-12-10",
     "nature": "avatar GitHub"
+  },
+  "gpt-6-3-astra": {
+    "chemin": "logos/gpt-6-3-astra.png",
+    "source": "https://github.com/openai.png",
+    "date": "2026-12-12",
+    "nature": "avatar GitHub"
   }
 }

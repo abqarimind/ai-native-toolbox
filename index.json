@@ -555,6 +555,11 @@
       "lien": "https://bfl.ai/blog/flux-3-1"
     },
     {
+      "identifiant": "gpt-6-3-astra",
+      "nom": "GPT-6.3 Astra",
+      "lien": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
       "identifiant": "granite-docling-v2",
       "nom": "Granite Docling v2",
       "lien": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
