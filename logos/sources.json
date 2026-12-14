@@ -178,5 +178,17 @@
     "source": "https://github.com/cohere-ai.png (PNG 460×460 ; avatar de l’organisation cohere-ai, pas un logo du modèle)",
     "date": "2026-12-10",
     "nature": "avatar GitHub"
+  },
+  "deepseek-v4-1-flash-1214": {
+    "chemin": "logos/deepseek-v4-1-flash-1214.png",
+    "source": "https://github.com/deepseek-ai.png (PNG 460×460 ; avatar de l’organisation deepseek-ai, pas un logo du modèle)",
+    "date": "2026-12-14",
+    "nature": "avatar GitHub"
+  },
+  "n8n-agents": {
+    "chemin": "logos/n8n-agents.jpg",
+    "source": "https://github.com/n8n-io.png (JPEG 460×460 ; avatar de l’organisation n8n-io)",
+    "date": "2026-12-14",
+    "nature": "avatar GitHub"
   }
 }
