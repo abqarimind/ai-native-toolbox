@@ -190,5 +190,11 @@
     "source": "https://github.com/n8n-io.png (JPEG 460×460 ; avatar de l’organisation n8n-io)",
     "date": "2026-12-14",
     "nature": "avatar GitHub"
+  },
+  "crush": {
+    "chemin": "logos/crush.png",
+    "source": "https://github.com/charmbracelet/crush/blob/main/internal/ui/notification/crush-icon.png (PNG 512×512 ; icône de Crush dans le dépôt officiel)",
+    "date": "2026-12-14",
+    "nature": "marque"
   }
 }

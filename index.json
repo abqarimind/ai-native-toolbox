@@ -134,6 +134,25 @@
       }
     },
     {
+      "identifiant": "crush",
+      "nom": "Crush",
+      "type": "logiciel",
+      "lien": "https://github.com/charmbracelet/crush",
+      "logo": {
+        "chemin": "logos/crush.png",
+        "source": "https://github.com/charmbracelet/crush/blob/main/internal/ui/notification/crush-icon.png (PNG 512×512 ; icône de Crush dans le dépôt officiel)",
+        "nature": "marque",
+        "date": "2026-12-14"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-14",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "C’est un agent de code qui mène lui-même une tâche de développement dans le terminal, avec le modèle choisi et ses outils.",
+        "hypothese": true
+      }
+    },
+    {
       "identifiant": "descript",
       "nom": "Descript",
       "type": "logiciel",
