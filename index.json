@@ -134,6 +134,25 @@
       }
     },
     {
+      "identifiant": "crush",
+      "nom": "Crush",
+      "type": "logiciel",
+      "lien": "https://github.com/charmbracelet/crush",
+      "logo": {
+        "chemin": "logos/crush.png",
+        "source": "https://github.com/charmbracelet/crush/blob/main/internal/ui/notification/crush-icon.png (PNG 512×512 ; icône de Crush dans le dépôt officiel)",
+        "nature": "marque",
+        "date": "2026-12-14"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-14",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "C’est un agent de code qui mène lui-même une tâche de développement dans le terminal, avec le modèle choisi et ses outils.",
+        "hypothese": true
+      }
+    },
+    {
       "identifiant": "descript",
       "nom": "Descript",
       "type": "logiciel",
@@ -320,6 +339,25 @@
       "geste_probable": {
         "valeur": "confronter",
         "justification": "Il met en regard du projet des écrans et parcours d’applications réelles servant de références.",
+        "hypothese": true
+      }
+    },
+    {
+      "identifiant": "n8n-agents",
+      "nom": "n8n Agents",
+      "type": "logiciel",
+      "lien": "https://blog.n8n.io/agent-channels/",
+      "logo": {
+        "chemin": "logos/n8n-agents.jpg",
+        "source": "https://github.com/n8n-io.png (JPEG 460×460 ; avatar de l’organisation n8n-io)",
+        "nature": "avatar GitHub",
+        "date": "2026-12-14"
+      },
+      "statut": "à essayer",
+      "verifie": "2026-12-14",
+      "geste_probable": {
+        "valeur": "orchestrer",
+        "justification": "Un agent n8n mène la conversation et appelle lui-même ses outils, en demandant une validation humaine quand c’est réglé.",
         "hypothese": true
       }
     },
@@ -548,6 +586,11 @@
       "identifiant": "cohere-transcribe-2",
       "nom": "Cohere Transcribe 2",
       "lien": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+      "identifiant": "deepseek-v4-1-flash-1214",
+      "nom": "DeepSeek-V4.1-Flash-1214",
+      "lien": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "identifiant": "flux-3-1-image",
